@@ -8,7 +8,7 @@ PySpark lab exercises executed on an AWS EMR cluster (`m5.large` instances in `u
 - `spark-word-count-repartition.py` — Repartitions input RDDs to 5 partitions (`repartition(5)`) and prints top words.
 - `spark-word-count-distinct.py` — Caches aggregated word counts with `.cache()` before filtering (`len(word) > 5`), computes total distinct words (`77928`), and prints top words.
 - `spark-word-count-longest-word.py` — Uses `.reduce()` with a helper (`clean_alpha_word`, stripping trailing `,` and `.` and checking `.isalpha()`) to find the longest alphabetic word (`straightforwardness`, length `19`).
-- Exercise 5 (`count_words_in_line`) — Maps lines with `count_words_in_line(line)` (`len(line.split(" "))`) and reduces to find the line with the maximum word count (`51` words).
+- `spark-word-count-max-line.py` — Defines `count_words_in_line(line)` (`len(line.split(" "))`) and uses `.reduce()` to find the line with the maximum word count (`51` words).
 
 ### Screenshots
 - `Exercise 1.png` — Spark History Server / task execution showing 5 partitions/tasks from `repartition(5)`.
